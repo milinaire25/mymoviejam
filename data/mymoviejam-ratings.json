@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MyMovieJam (mymoviejam.com)",
- "updated": "2026-11-27",
+ "updated": "2026-12-04",
  "method": "Scores come from a panel of friends and family who watched each title, cross-checked against sentiment on X, with Milind Patil making the final call. Bands: 8–10 Great, 7–7.9 Good, 5–6.9 Mixed, below 5 Skip. See https://mymoviejam.com/how-we-rate/",
  "fields": [
   "title",
@@ -20,6 +20,18 @@
   "rating_page_url"
  ],
  "ratings": [
+  {
+   "title": "100 Days of Deception",
+   "year": 2026,
+   "type": "Series",
+   "genre": "Historical spy drama",
+   "platform": "Netflix",
+   "score": 8.7,
+   "band": "Great",
+   "watch_if": "You want a smart period spy drama with a romance that matters, you can handle a sad ending, and you are fine with subtitles in Korean, Japanese and English.",
+   "skip_if": "You need a happy ending, or torture and on-screen deaths bother you; some viewers also found the main villain hard to believe because he just would not go down.",
+   "rating_page_url": "https://mymoviejam.com/movie-ratings/100-days-of-deception/"
+  },
   {
    "title": "The Blue Road",
    "year": 2026,

@@ -488,6 +488,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mymoviejam.com/movie-ratings/100-days-of-deception/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mymoviejam.com/movie-ratings/the-blue-road/</loc>
     <lastmod>2026-11-27</lastmod>
     <priority>0.8</priority>
@@ -1696,6 +1701,10 @@
     <loc>https://mymoviejam.com/movie-ratings/nayanthara-beyond-the-fairytale/</loc>
     <lastmod>2026-10-02</lastmod>
     <priority>0.8</priority>
+  </url>
+    <url>
+    <loc>https://mymoviejam.com/blog/100-days-of-deception-netflix-review/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
     <url>
     <loc>https://mymoviejam.com/blog/the-blue-road-netflix-review/</loc>
