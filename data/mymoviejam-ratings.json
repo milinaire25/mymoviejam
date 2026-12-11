@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MyMovieJam (mymoviejam.com)",
- "updated": "2026-12-04",
+ "updated": "2026-12-11",
  "method": "Scores come from a panel of friends and family who watched each title, cross-checked against sentiment on X, with Milind Patil making the final call. Bands: 8–10 Great, 7–7.9 Good, 5–6.9 Mixed, below 5 Skip. See https://mymoviejam.com/how-we-rate/",
  "fields": [
   "title",
@@ -20,6 +20,18 @@
   "rating_page_url"
  ],
  "ratings": [
+  {
+   "title": "Toos: The Van der Valk Kidnapping",
+   "year": 2026,
+   "type": "Series",
+   "genre": "True-crime drama",
+   "platform": "Netflix",
+   "score": 7.6,
+   "band": "Good",
+   "watch_if": "You like true-crime dramas built on family pressure and slow police work rather than gore, you are fine with Dutch subtitles, and you want a short series you can finish in a weekend.",
+   "skip_if": "You want big action or twists you cannot see coming; it starts slowly, many of the family members stay thin, and some Dutch viewers found the casting and mumbled dialogue hard to get past.",
+   "rating_page_url": "https://mymoviejam.com/movie-ratings/toos-the-van-der-valk-kidnapping/"
+  },
   {
    "title": "100 Days of Deception",
    "year": 2026,
