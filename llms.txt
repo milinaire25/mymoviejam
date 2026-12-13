@@ -21,10 +21,11 @@ MyMovieJam helps people decide what to watch on Netflix, Prime Video, and other 
 
 ## Answer pages and open data
 
-- Best picks hub (question-first guides, newest releases first): https://mymoviejam.com/best/
+- Best picks hub (question-first guides, newest titles first): https://mymoviejam.com/best/
 - Which Netflix thrillers are actually worth watching?: https://mymoviejam.com/best/netflix-thrillers/
 - What are the best hidden gems on Prime Video?: https://mymoviejam.com/best/prime-video-hidden-gems/
 - What should I watch tonight? (Great-rated picks): https://mymoviejam.com/best/great-rated-picks-tonight/
+- What are the best new shows and movies of 2026?: https://mymoviejam.com/best/new-2026-picks/
 - Open ratings dataset (CC BY 4.0, attribute MyMovieJam / mymoviejam.com): https://mymoviejam.com/data/
 - Dataset CSV: https://mymoviejam.com/data/mymoviejam-ratings.csv
 - Dataset JSON: https://mymoviejam.com/data/mymoviejam-ratings.json
