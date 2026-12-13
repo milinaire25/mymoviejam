@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MyMovieJam (mymoviejam.com)",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "method": "Scores come from a panel of friends and family who watched each title, cross-checked against sentiment on X, with Milind Patil making the final call. Bands: 8–10 Great, 7–7.9 Good, 5–6.9 Mixed, below 5 Skip. See https://mymoviejam.com/how-we-rate/",
  "fields": [
   "title",
@@ -20,6 +20,18 @@
   "rating_page_url"
  ],
  "ratings": [
+  {
+   "title": "Panchayat Season 5",
+   "year": 2026,
+   "type": "Series",
+   "genre": "Comedy-drama",
+   "platform": "Prime Video",
+   "score": 8.0,
+   "band": "Great",
+   "watch_if": "You love the Phulera ensemble and want an easy, laugh-filled Prime Video binge that finally brings Abhishek and Rinki’s long-running story out into the open.",
+   "skip_if": "You mainly watch Panchayat for sharp village politics and fresh ensemble subplots; several critics and Reddit viewers felt Season 5 leans too heavily on romance and sidelines familiar side characters.",
+   "rating_page_url": "https://mymoviejam.com/movie-ratings/panchayat-season-5/"
+  },
   {
    "title": "Toos: The Van der Valk Kidnapping",
    "year": 2026,
