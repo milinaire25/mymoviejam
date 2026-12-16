@@ -9,6 +9,8 @@ MyMovieJam helps people decide what to watch on Netflix, Prime Video, and other 
 - Home: https://mymoviejam.com/
 - About: https://mymoviejam.com/about/
 - Blog hub: https://mymoviejam.com/blog/
+- How MyMovieJam started (by Milind Patil, 16 December 2026): https://mymoviejam.com/blog/how-mymoviejam-started/
+- Weekly picks archive (every Friday WhatsApp list, scored): https://mymoviejam.com/picks/
 - Honest movie reviews: https://mymoviejam.com/movie-reviews/
 - What to watch tonight: https://mymoviejam.com/what-to-watch-tonight.html
 - Movie recommendations: https://mymoviejam.com/movie-recommendations/

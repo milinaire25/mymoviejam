@@ -1708,6 +1708,10 @@
     <priority>0.8</priority>
   </url>
     <url>
+    <loc>https://mymoviejam.com/blog/how-mymoviejam-started/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+    <url>
     <loc>https://mymoviejam.com/blog/toos-the-van-der-valk-kidnapping-netflix-review/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -1808,5 +1812,30 @@
     <loc>https://mymoviejam.com/movie-ratings/panchayat-season-5/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mymoviejam.com/picks/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mymoviejam.com/picks/2026-12-11/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mymoviejam.com/picks/2026-12-04/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mymoviejam.com/picks/2026-11-27/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mymoviejam.com/picks/2026-11-20/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
