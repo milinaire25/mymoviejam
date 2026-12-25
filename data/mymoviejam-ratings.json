@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MyMovieJam (mymoviejam.com)",
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "method": "Scores come from a panel of friends and family who watched each title, cross-checked against sentiment on X, with Milind Patil making the final call. Bands: 8–10 Great, 7–7.9 Good, 5–6.9 Mixed, below 5 Skip. See https://mymoviejam.com/how-we-rate/",
  "fields": [
   "title",
@@ -20,6 +20,18 @@
   "rating_page_url"
  ],
  "ratings": [
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "year": 2026,
+   "type": "Movie",
+   "genre": "Crime comedy-drama",
+   "platform": "Netflix",
+   "score": 8.3,
+   "band": "Great",
+   "watch_if": "You liked Brad Pitt’s Cliff Booth in Once Upon a Time in Hollywood, you want sharp Tarantino dialogue paired with Fincher’s darker bursts of violence, and you are in the mood for a 1970s Los Angeles crime hangout movie on Netflix tonight.",
+   "skip_if": "Distracting de-aging and AI-assisted background shots pull you out of a film, you want a lean thriller under two hours, or hard-R profanity, bloody violence and nudity are a dealbreaker.",
+   "rating_page_url": "https://mymoviejam.com/movie-ratings/the-further-mis-adventures-of-cliff-booth/"
+  },
   {
    "title": "Ray Gunn",
    "year": 2026,
